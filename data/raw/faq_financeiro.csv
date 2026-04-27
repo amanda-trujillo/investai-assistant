@@ -1,0 +1,11 @@
+id;categoria;pergunta;resposta
+1;produto_financeiro;O que é Tesouro Selic?;Tesouro Selic é um título público de renda fixa com liquidez diária e baixo risco.
+2;produto_financeiro;O que é CDB?;CDB é um título emitido por bancos que rende juros sobre o valor investido.
+3;liquidez_risco;CDB tem liquidez diária?;Depende do tipo de CDB. Alguns possuem liquidez diária e outros só no vencimento.
+4;perfil_investidor;O que significa perfil moderado?;Perfil moderado aceita algum risco em troca de maior rentabilidade.
+5;ativacao_conta;Como ativar minha conta de investimentos?;Para ativar sua conta, é necessário realizar o primeiro aporte.
+6;aporte_transferencia;Como transferir dinheiro para minha conta?;Você pode transferir via TED ou Pix para a conta da corretora.
+7;duvida_educacional;O que é renda fixa?;Renda fixa é um tipo de investimento com regras de rentabilidade definidas no momento da aplicação.
+8;duvida_educacional;O que é liquidez diária?;Liquidez diária significa que você pode resgatar o dinheiro a qualquer momento.
+9;duvida_educacional;O que é risco em investimentos?;Risco é a possibilidade de perda ou variação no retorno do investimento.
+10;fora_do_escopo;Qual investimento é melhor para mim?;A escolha do melhor investimento depende do seu perfil e objetivos financeiros.
