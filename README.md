@@ -1,4 +1,4 @@
-# InvestAI Assistant — RAG com IA Generativa aplicada ao mercado financeiro
+# InvestAI Assistant: RAG com IA Generativa aplicada ao mercado financeiro
 
 Assistente inteligente que responde dúvidas sobre investimentos utilizando **RAG (Retrieval-Augmented Generation)**, combinando busca semântica com LLMs para gerar respostas contextualizadas e confiáveis.
 
